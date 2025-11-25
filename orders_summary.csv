@@ -1,0 +1,8 @@
+metric,value
+original_rows,32313
+final_rows,32313
+rows_removed,0
+total_columns,11
+orders_with_price,32313
+orders_with_cogs,32313
+negative_margin_count,0

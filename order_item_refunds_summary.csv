@@ -1,0 +1,12 @@
+metric,value
+Original rows,1731
+Invalid rows removed,0
+Duplicate rows removed,0
+Final rows,1731
+Total columns,6
+Date range (earliest),2012-04-06 11:32:43
+Date range (latest),2015-04-01 18:11:08
+Total refund amount,$85338.69
+Average refund amount,$49.30
+Max refund amount,$59.99
+Outlier refunds,129
